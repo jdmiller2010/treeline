@@ -27,7 +27,7 @@ This file is the source for the **Open-source licenses** page in the parent app 
 | [Flask](https://github.com/pallets/flask) | The API | BSD-3-Clause |
 | [gunicorn](https://github.com/benoitc/gunicorn) | Runs the API | MIT |
 | [pywebpush](https://github.com/web-push-libs/pywebpush) 2.5.0 and [py-vapid](https://github.com/web-push-libs/vapid) 1.9.6 | Notifications on parents' phones and the key generator | MPL-2.0 (used unmodified, as installed from PyPI) |
-| [http-ece](https://github.com/web-push-libs/encrypted-content-encoding) 1.2.1 | Encrypts those notifications | MIT |
+| [http-ece](https://github.com/web-push-libs/encrypted-content-encoding) 1.2.2 | Encrypts those notifications | MIT |
 | [cryptography](https://github.com/pyca/cryptography) | Used by the above | Apache-2.0 or BSD-3-Clause |
 | [Caddy](https://caddyserver.com/) (Ubuntu package `caddy` 2.6.2 on the VM; the `caddy:2` image for local HTTPS) | HTTPS and certificates | Apache-2.0 |
 | [boto3](https://github.com/boto/boto3), [botocore](https://github.com/boto/botocore), [s3transfer](https://github.com/boto/s3transfer), [jmespath](https://github.com/jmespath/jmespath.py), [python-dateutil](https://github.com/dateutil/dateutil), [six](https://github.com/benjaminp/six) and [urllib3](https://github.com/urllib3/urllib3) (pinned with hashes in `deploy/native/requirements-tools.lock`) | The VM's root-run tools: reading secrets from SSM, uploading backups to S3 | Apache-2.0 (boto3, botocore, s3transfer, python-dateutil), MIT (jmespath, urllib3), MIT (six) |
